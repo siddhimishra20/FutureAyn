@@ -1,5 +1,8 @@
 # FutureAyn – Backend Documentation 
 
+<img width="988" height="552" alt="image" src="https://github.com/user-attachments/assets/9ca1756f-c4af-47cc-b4b6-a6238ea6793f" />
+
+
 ## Overview
 
 This project is an AI-powered Market Intelligence Dashboard designed to scrape, process,
